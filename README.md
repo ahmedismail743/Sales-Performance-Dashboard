@@ -13,4 +13,3 @@ Insights Included: Sales by Category/Sub-Category, Monthly Sales Trends, and Top
 🛠 Tools Used: Excel (Pivot Tables, Slicers, Conditional Formatting)
 💡 Feedback is always welcome as I continue my data journey!
 
-![Dashboard Preview](dash.png)
