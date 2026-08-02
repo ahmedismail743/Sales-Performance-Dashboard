@@ -11,6 +11,5 @@ Interactive Filters: Region, Category, and Year (2015–2018)
 Insights Included: Sales by Category/Sub-Category, Monthly Sales Trends, and Top 10 Products.
 
 🛠 Tools Used: Excel (Pivot Tables, Slicers, Conditional Formatting)
-💡 Feedback is always welcome as I continue my data journey!
 
 ![Dashboard Preview](dash.png)
